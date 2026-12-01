@@ -8,27 +8,33 @@ def add_result(guess, number, color, won):
     if won:
         score += 10
 
-    history.append({
+    result = {
         "tebakan": guess,
         "angka": number,
         "warna": color,
         "benar": won
-    })
+    }
+
+    history.append(result)
 
 
 def show_score():
+    print("\n=== SKOR PERMAINAN ===")
     print(f"Total poin: {score}")
 
 
 def show_history():
+    print("\n=== RIWAYAT PERMAINAN ===")
+
     if not history:
         print("Belum ada riwayat permainan.")
         return
 
-    print("\n=== RIWAYAT PERMAINAN ===")
     for index, result in enumerate(history, start=1):
         status = "Benar" if result["benar"] else "Salah"
+
         print(
             f"{index}. Tebakan: {result['tebakan']} | "
-            f"Hasil: {result['angka']} ({result['warna']}) | {status}"
+            f"Hasil: {result['angka']} ({result['warna']}) | "
+            f"Status: {status}"
         )
