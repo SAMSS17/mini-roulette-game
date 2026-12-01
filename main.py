@@ -1,5 +1,14 @@
+
 from roulette import spin_roulette, get_color
 from scoreboard import add_result, show_score, show_history
+
+
+def show_rules():
+    print("\n=== ATURAN PERMAINAN ===")
+    print("1. Pilih salah satu warna: merah, hitam, atau hijau.")
+    print("2. Angka roulette berkisar dari 0 sampai 36.")
+    print("3. Tebakan yang benar mendapatkan 10 poin.")
+    print("4. Tidak ada taruhan atau uang dalam permainan.")
 
 
 def play_game():
@@ -30,7 +39,8 @@ def main():
         print("1. Mulai permainan")
         print("2. Lihat skor")
         print("3. Lihat riwayat")
-        print("4. Keluar")
+        print("4. Aturan permainan")
+        print("5. Keluar")
 
         choice = input("Pilih menu: ").strip()
 
@@ -41,6 +51,8 @@ def main():
         elif choice == "3":
             show_history()
         elif choice == "4":
+            show_rules()
+        elif choice == "5":
             print("Permainan selesai.")
             break
         else:
