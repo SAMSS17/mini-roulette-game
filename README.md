@@ -45,7 +45,39 @@ Setelah program berjalan, menu utama akan ditampilkan. Pemain dapat memilih menu
 
 ### Alur Kerja Program
 
-Program dimulai dengan menampilkan menu utama. Pemain memilih menu yang tersedia. Jika memilih permainan, pemain memasukkan tebakan warna. Program kemudian menghasilkan angka secara acak dan menentukan warna hasilnya. Tebakan pemain dibandingkan dengan hasil tersebut untuk menentukan poin. Skor dan riwayat permainan dapat dilihat melalui menu yang tersedia.
+
+```mermaid
+flowchart TD
+    A([Mulai]) --> B[Tampilkan Menu Utama]
+    B --> C[/Masukkan Pilihan Menu/]
+    C --> D{Pilihan Menu}
+
+    D -->|1| E[/Masukkan Tebakan Warna/]
+    E --> F{Tebakan Valid?}
+    F -->|Tidak| G[Tampilkan Pesan Pilihan Tidak Tersedia]
+    G --> B
+
+    F -->|Ya| H[Acak Angka Roulette 0-36]
+    H --> I[Tentukan Warna Hasil]
+    I --> J{Tebakan Benar?}
+    J -->|Ya| K[Tampilkan Pesan Benar dan 10 Poin]
+    J -->|Tidak| L[Tampilkan Pesan Tebakan Belum Tepat]
+    K --> M[Simpan Hasil Permainan]
+    L --> M
+    M --> B
+
+    D -->|2| N[Tampilkan Total Skor]
+    N --> B
+    D -->|3| O[Tampilkan Riwayat Permainan]
+    O --> B
+    D -->|4| P[Tampilkan Aturan Permainan]
+    P --> B
+    D -->|5| Q[Tampilkan Pesan Permainan Selesai]
+    Q --> R([Selesai])
+    D -->|Selain 1-5| S[Tampilkan Pesan Menu Tidak Valid]
+    S --> B
+```
+
 
 ### Pengujian Program
 
