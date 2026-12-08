@@ -14,22 +14,31 @@ Mini Roulette Game merupakan permainan sederhana berbasis Python yang menggunaka
 - Menampilkan riwayat permainan.
 - Menampilkan aturan permainan.
 
-## Panduan Instalasi
+ ## Panduan Instalasi
 
 1. Pastikan Python sudah terpasang pada komputer.
-2. Unduh repository ini melalui GitHub.
-3. Ekstrak file ZIP yang telah diunduh.
-4. Buka folder proyek menggunakan terminal atau Visual Studio Code.
+2. Buka repository Mini Roulette Game di GitHub.
+3. Klik tombol **Code**, kemudian pilih **Download ZIP**.
+4. Ekstrak file ZIP ke folder yang diinginkan.
+5. Buka folder proyek menggunakan Visual Studio Code atau terminal.
 
 ## Panduan Menjalankan Program
 
-Jalankan perintah berikut pada terminal di dalam folder proyek:
+Pastikan terminal sudah berada di dalam folder proyek. Jalankan perintah berikut:
 
 ```bash
 python main.py
 ```
 
-Setelah program berjalan, menu utama akan ditampilkan. Pemain dapat memilih menu permainan, melihat skor, melihat riwayat, membaca aturan, atau keluar dari program.
+Program akan menampilkan menu utama Mini Roulette Game.
+
+Pilih menu sesuai kebutuhan:
+
+- `1` untuk memulai permainan.
+- `2` untuk melihat skor.
+- `3` untuk melihat riwayat permainan.
+- `4` untuk melihat aturan permainan.
+- `5` untuk keluar dari program.
 
 ## Dokumentasi Teknis
 
