@@ -44,6 +44,14 @@ Pilih menu sesuai kebutuhan:
 
 ### Struktur File
 
+| File | Fungsi |
+|---|---|
+| `main.py` | Mengatur menu utama dan jalannya permainan |
+| `roulette.py` | Menghasilkan angka acak, memvalidasi angka, dan menentukan warna |
+| `scoreboard.py` | Menyimpan serta menampilkan skor dan riwayat permainan |
+| `test_roulette.py` | Menguji fungsi pada modul roulette |
+| `test_scoreboard.py` | Menguji fungsi pada modul scoreboard |
+
 | File | Keterangan |
 |---|---|
 | `main.py` | Program utama dan menu permainan |
@@ -53,6 +61,10 @@ Pilih menu sesuai kebutuhan:
 | `test_scoreboard.py` | Pengujian fungsi scoreboard |
 
 ### Alur Kerja Program
+
+Program dimulai dengan menampilkan menu utama. Pemain dapat memilih untuk memulai permainan, melihat skor, melihat riwayat, membaca aturan, atau keluar dari program.
+
+Ketika permainan dimulai, pemain memasukkan tebakan warna. Program memvalidasi masukan, menghasilkan angka roulette secara acak, menentukan warna hasil, kemudian membandingkannya dengan tebakan pemain. Hasil permainan selanjutnya disimpan dalam scoreboard.
 
 
 ```mermaid
@@ -90,12 +102,23 @@ flowchart TD
 
 ### Pengujian Program
 
-Pengujian dilakukan menggunakan dua file berikut:
+Pengujian dilakukan untuk memastikan setiap fungsi berjalan sesuai dengan yang diharapkan.
 
-- `python test_roulette.py`
-- `python test_scoreboard.py`
+Jalankan perintah berikut melalui terminal:
 
-Kedua file digunakan untuk menguji fungsi pengacakan, validasi angka, penentuan warna, serta pengelolaan skor dan riwayat.
+```bash
+python test_roulette.py
+```
+
+Perintah tersebut digunakan untuk menguji fungsi pengacakan angka, validasi angka, dan penentuan warna.
+
+Selanjutnya jalankan:
+
+```bash
+python test_scoreboard.py
+```
+
+Perintah tersebut digunakan untuk menguji fungsi penambahan skor, penampilan skor, dan riwayat permainan.
 
 ## Kontributor
 
